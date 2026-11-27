@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sample-1",
+    "name": "TI-84 Plus Graphing Calculator",
+    "type": "lost",
+    "category": "Electronics",
+    "location": "Main Library (2nd Floor)",
+    "contact": "rohan.sharma@college.edu",
+    "description": "Black graphing calculator with a small yellow star sticker on the back cover. Left near the quiet study tables around 2:30 PM.",
+    "image": "/images/item-calculator.jpg",
+    "status": "open",
+    "createdAt": "2026-11-27T09:15:00.000Z"
+  },
+  {
+    "id": "sample-2",
+    "name": "Blue Hydro Flask Water Bottle",
+    "type": "found",
+    "category": "Accessories",
+    "location": "Student Cafeteria",
+    "contact": "ananya.verma@college.edu",
+    "description": "32 oz navy blue insulated water bottle with a campus debate club sticker. Found on the table near the coffee counter.",
+    "image": "/images/item-bottle.jpg",
+    "status": "open",
+    "createdAt": "2026-11-27T08:40:00.000Z"
+  },
+  {
+    "id": "sample-3",
+    "name": "BBA Student ID Card (Aarav Mehta)",
+    "type": "lost",
+    "category": "ID Cards & Wallets",
+    "location": "BBA Block - Room 204",
+    "contact": "98765-43210",
+    "description": "College ID card in a clear plastic holder with a blue lanyard. Dropped after the Principles of Management lecture.",
+    "image": "/images/item-idcard.jpg",
+    "status": "open",
+    "createdAt": "2026-11-26T15:20:00.000Z"
+  },
+  {
+    "id": "sample-4",
+    "name": "Silver Bike Key with Red Tag",
+    "type": "found",
+    "category": "Keys",
+    "location": "North Parking Lot",
+    "contact": "security.desk@college.edu",
+    "description": "Single silver key attached to a red fabric keychain reading 'Drive Safe'. Handed in near Gate 2 security booth.",
+    "image": "/images/item-keys.jpg",
+    "status": "open",
+    "createdAt": "2026-11-26T13:05:00.000Z"
+  },
+  {
+    "id": "sample-5",
+    "name": "Financial Accounting Notebook & Pen Pouch",
+    "type": "lost",
+    "category": "Books & Notes",
+    "location": "Computer Lab 1",
+    "contact": "priya.nair@college.edu",
+    "description": "Spiral-bound blue notebook with handwritten BBA Semester 3 notes and a grey zippered pen pouch.",
+    "image": "/images/item-notebook.jpg",
+    "status": "open",
+    "createdAt": "2026-11-25T16:45:00.000Z"
+  },
+  {
+    "id": "sample-6",
+    "name": "Apple AirPods (White Charging Case)",
+    "type": "found",
+    "category": "Electronics",
+    "location": "Sports Complex Bleachers",
+    "contact": "vikram.patel@college.edu",
+    "description": "White AirPods case found under the third row of bleachers after evening basketball practice. Please describe the initials inside to claim.",
+    "image": "/images/item-airpods.jpg",
+    "status": "open",
+    "createdAt": "2026-11-25T11:30:00.000Z"
+  }
+]
